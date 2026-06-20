@@ -438,6 +438,7 @@ AI moves fast. The solopreneurs who stay ahead learn continuously. These are the
 - [Prompt Engineering for Everyone](https://learnprompting.org) - Free, comprehensive guide to writing better prompts for any AI system. Bookmark this. `Free`
 - [Harvard CS50 AI](https://cs50.harvard.edu/ai) - Free Harvard course on AI concepts. More technical, but accessible to motivated non-developers. `Free`
 - [Google — AI Essentials](https://grow.google/certificates/ai-essentials/) - Google's AI literacy course for non-technical professionals. `Free`
+- [One Person Company](https://onepersoncompany.com) - Free library of 317 actionable skill guides plus an SEO playbook for solo founders building with AI. `Free`
 
 ### Communities
 
